@@ -6,8 +6,6 @@ build_platform:
   # headers, and configure relies on try_run() checks
   linux_aarch64: linux_aarch64
   osx_arm64: osx_arm64
-conda_build:
-  pkg_format: '2'
 conda_forge_output_validation: true
 github:
   branch_name: main
@@ -18,3 +16,5 @@ provider:
   osx_arm64: default
   win: azure
 test: native_and_emulated
+conda_build_tool: rattler-build
+conda_install_tool: pixi
